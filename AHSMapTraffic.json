@@ -1,0 +1,19 @@
+{
+  "latest": "1.0.0",
+  "date": "2026-12-14",
+  "url": "https://airhispania.com/modpub01.php?tCod=20110524110821",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "notes": [
+        "Primera versión con número de versión y aviso de actualizaciones.",
+        "Crucero escalonado: se vuela bajo y se sube solo para salvar obstáculos; 2000 ft de margen en montaña.",
+        "Avisos de cuándo subir y bajar, con el nivel, al estilo del TOD.",
+        "Cartas VAC giradas automáticamente a horizontal en el visor, con botón de girar.",
+        "Velocidad del avión en el recuadro de información de arriba.",
+        "Un color por red (IVAO azul, VATSIM verde, AHS ámbar), siluetas sin borde y relieve sin parpadeo."
+      ]
+    }
+  ]
+}
