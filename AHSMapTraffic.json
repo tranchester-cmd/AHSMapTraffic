@@ -1,18 +1,22 @@
 {
   "latest": "1.0.0",
-  "date": "2026-12-14",
-  "url": "https://airhispania.com/modpub01.php?tCod=20110524110821",
+  "date": "2026-12-15",
+  "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
     {
       "version": "1.0.0",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "notes": [
-        "Primera versión con número de versión y aviso de actualizaciones.",
-        "Crucero escalonado: se vuela bajo y se sube solo para salvar obstáculos; 2000 ft de margen en montaña.",
-        "Avisos de cuándo subir y bajar, con el nivel, al estilo del TOD.",
-        "Cartas VAC giradas automáticamente a horizontal en el visor, con botón de girar.",
-        "Velocidad del avión en el recuadro de información de arriba.",
-        "Un color por red (IVAO azul, VATSIM verde, AHS ámbar), siluetas sin borde y relieve sin parpadeo."
+        "Tu avion sale siempre desde MSFS cuando el simulador esta abierto (en linea o no) y ya no deriva ni cruza pistas al rodar; se quito la casilla (ahora es automatico).",
+        "Los aviones se dibujan siempre como silueta, tambien cuando estan parados (antes salian como un punto).",
+        "En el plano del aerodromo, los designadores de pista salen en su cabecera correcta (segun el rumbo).",
+        "En la llegada, el lado del circuito (izquierdas/derechas) sigue tu posicion real y ya no se queda cambiado.",
+        "La frecuencia de los ATC de AirHispania es la que pone el controlador, no la de las cartas AIP.",
+        "Crucero escalonado: se vuela bajo y se sube solo para salvar obstaculos aislados; margen de montaña 2000 ft tambien en VFR, con avisos de cuando subir y bajar de nivel.",
+        "En el recuadro de arriba sale tambien tu velocidad sobre el suelo.",
+        "Las cartas VAC verticales se ponen solas en horizontal, con un boton para girarlas.",
+        "Colores de red mas diferenciados (IVAO azul marino casi negro) y relieve sin parpadeo.",
+        "Aviso cuando el servicio de terreno limita las consultas, y comprobacion de actualizaciones al arrancar."
       ]
     }
   ]
