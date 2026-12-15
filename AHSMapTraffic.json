@@ -1,8 +1,17 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "date": "2026-12-15",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-15",
+      "notes": [
+        "Arreglado el giro de los aviones al hacer zoom: ya no dan varias vueltas sobre si mismos.",
+        "El punto de descenso (TOD) ya no se queda pegado al avion durante el descenso: queda fijo en su punto y desaparece al llegar a la altitud objetivo.",
+        "Arreglado que el TOC desapareciera nada mas despegar: ahora se mantiene durante la subida y solo desaparece al alcanzar la altura de crucero."
+      ]
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-15",
