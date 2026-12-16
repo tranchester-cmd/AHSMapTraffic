@@ -1,8 +1,18 @@
 {
-  "latest": "1.0.1",
-  "date": "2026-12-15",
+  "latest": "1.0.2",
+  "date": "2026-12-16",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-16",
+      "notes": [
+        "Camara automatica por fase de vuelo: zoom al aerodromo para rodar; al despegar se queda sobre el campo hasta salir del ATZ y entonces centra la ruta; al llegar, al entrar en el ATZ del destino vuelve sobre el campo, al tomar tierra hace zoom al aerodromo y al llegar a la rampa acerca el zoom (nivel 18) para ver las calles de rodaje y las plazas, siguiendote por si te sales de pantalla (se puede desactivar).",
+        "En el mapa, sobre cada tramo de la ruta sale su rumbo verdadero y su distancia en NM, con el tamano ajustado al zoom.",
+        "Las etiquetas de TOC y TOD y su tramo ahora quedan siempre sobre la linea de ruta (antes se pegaban al avion en vuelo).",
+        "El TOC se queda quieto en su punto calculado (regimen de ascenso previsto del avion) y solo se desplaza si subes mas despacio o mas deprisa de lo previsto; ya no salta con la velocidad vertical. Se borra al alcanzar el crucero."
+      ]
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-15",
