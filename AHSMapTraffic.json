@@ -1,8 +1,17 @@
 {
-  "latest": "1.0.2",
-  "date": "2026-12-16",
+  "latest": "1.0.3",
+  "date": "2026-12-19",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-19",
+      "notes": [
+        "Nuevo indicador «MSFS: conectado / sin conexion» en la barra de estado; al cerrar, el enlace con el simulador se cierra de forma limpia para que no quede enganchado y el siguiente arranque reconecte bien, y si no logra enlazar se anota el motivo en el registro.",
+        "Nuevo mapa base «Terreno VFR» (Esri World Topographic): terreno con bosques en verde, relieve y nombres, parecido al mapa VFR de Navigraph. Se elige con el boton de mapa base y admite el relieve por encima.",
+        "Nuevo mapa base «Topo IGN»: mapa topografico oficial del IGN (MTN), muy detallado para Espana (fuera de Espana no tiene cobertura). Se elige con el boton de mapa base."
+      ]
+    },
     {
       "version": "1.0.2",
       "date": "2026-12-16",
