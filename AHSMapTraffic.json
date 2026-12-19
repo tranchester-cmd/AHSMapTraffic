@@ -1,8 +1,15 @@
 {
-  "latest": "1.0.3",
+  "latest": "1.0.4",
   "date": "2026-12-19",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "1.0.4",
+      "date": "2026-12-19",
+      "notes": [
+        "Arreglos menores de estabilidad y de la conexion con el simulador."
+      ]
+    },
     {
       "version": "1.0.3",
       "date": "2026-12-19",
