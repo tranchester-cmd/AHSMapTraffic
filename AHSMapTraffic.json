@@ -1,8 +1,18 @@
 {
-  "latest": "1.0.4",
-  "date": "2026-12-19",
+  "latest": "1.1.6",
+  "date": "2026-12-21",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "1.1.6",
+      "date": "2026-12-21",
+      "notes": [
+        "Nueva base de mapa \"Carta VFR\" (carta aeronautica OpenFlightMaps de Europa), con el ciclo AIRAC actualizandose solo cada 28 dias.",
+        "Nueva base de mapa \"Satelite\" (imagen Esri nitida al maximo zoom, para ver el asfalto de la pista).",
+        "El mapa recuerda la ultima base y las capas (aerodromos, espacios aereos, relieve) al cerrar y abrir.",
+        "Nueva base \"Terreno VFR + Carta\": terreno detallado de Esri con la capa aeronautica de OpenFlightMaps encima (espacios aereos y aerodromos), con AIRAC automatico."
+      ]
+    },
     {
       "version": "1.0.4",
       "date": "2026-12-19",
