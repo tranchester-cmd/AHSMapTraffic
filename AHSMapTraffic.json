@@ -1,8 +1,31 @@
 {
-  "latest": "1.1.6",
-  "date": "2026-12-21",
+  "latest": "2.1.0",
+  "date": "2026-12-27",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "2.1.0",
+      "date": "2026-12-27",
+      "notes": [
+        "Nuevo modo IFR: conmutador VFR/IFR en el panel, con distintivo de color en el mapa (VFR magenta, IFR cian). El modo se recuerda al cerrar.",
+        "Al pasar a IFR el mapa se despeja solo: oculta lo visual de VFR (puntos de notificacion y ATZ) y muestra lo de IFR; al volver a VFR se restaura.",
+        "Radioayudas (VOR, NDB, DME, VORTAC) de OurAirports, con simbolos aeronauticos, visibles en modo IFR al acercar.",
+        "Ruta de SimBrief enriquecida en IFR: aerovias rotuladas por tramo, nivel (FL) en cada fijo y SID/STAR diferenciados.",
+        "Importacion de SimBrief por alias (sin contrasena) y aviso automatico cuando creas un plan nuevo (preguntando antes de importarlo).",
+        "Cartas IFR de ENAIRE (gratis): enroute de toda Espana y, por cada aerodromo del plan, sus SID, STAR y aproximaciones con su nombre completo (p. ej. IAC 6 - ILS Z RWY 21), que salen solas en la cajita del plan.",
+        "Cada modo recuerda su propio plan: al conmutar VFR/IFR se intercambian; la X solo quita el del modo actual.",
+        "Tramo activo en directo: el programa resalta en verde el tramo hacia el siguiente punto del FMS del simulador, y se actualiza si cambias el plan en el avion.",
+        "Dibujo de procedimientos en el mapa: al elegir SID, STAR o aproximacion se dibuja en naranja; al cambiar de procedimiento sustituye al anterior.",
+        "Altitud minima por sector (MORA), en VFR e IFR, con rejilla en cian y numeros proporcionales al zoom. Usa el MORA oficial de X-Plane si lo tienes; si no, una estimacion del terreno (dominio publico) que se calcula sola y se guarda en cache.",
+        "El aviso de dependencia ATC ahora salta aunque el servidor no mande el radio del control (se le asigna un alcance por tipo), para no perder avisos de torre.",
+        "Altitud de transicion automatica: tabla oficial de Espana (6000 ft, salvo Granada 7000 y La Seu 8000) y, en IFR, la que trae el plan de SimBrief para origen y destino.",
+        "Dependencias ATC coloreadas en el mapa: al pasar el raton por encima sale su nombre y su frecuencia, en las tres redes (AirHispania, IVAO y VATSIM).",
+        "Camara y circuito tambien en aerodromos pequenos que no estan en la base de datos: se toman las pistas de OpenStreetMap y la elevacion del terreno, asi funcionan el zoom de salida/pista y la altura de circuito (p. ej. Palafolls o Pla de Bages).",
+        "En el origen puedes alejar el zoom y mover el mapa; a los 5 segundos sin tocar nada la camara vuelve sola a su vista. Ver toda la ruta (clic en la caja del plan) tambien respeta ese margen.",
+        "Aviso de zonas: ahora distingue entrar de salir (Vas a entrar / Estas dentro / Sales de).",
+        "Las etiquetas de los aviones muestran la altura como nivel de vuelo (FLxxx) por encima de la altitud de transición (6000 ft en España) y en pies por debajo."
+      ]
+    },
     {
       "version": "1.1.6",
       "date": "2026-12-21",
