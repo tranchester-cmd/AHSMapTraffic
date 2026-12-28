@@ -1,8 +1,22 @@
 {
-  "latest": "2.1.0",
-  "date": "2026-12-27",
+  "latest": "2.2.0",
+  "date": "2026-12-28",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "2.2.0",
+      "date": "2026-12-28",
+      "notes": [
+        "Aviso persistente y discreto bajo la caja de arriba en cruceros escalonados: indica el nivel al que subir o bajar (primero el primero, luego el siguiente... hasta el crucero final de la caja). No se dibuja en el mapa y se mantiene hasta alcanzar esa altitud; del descenso final al circuito se encarga el TOD.",
+        "Aviso de cambio de altimetro mas inteligente: solo salta si NO lo tienes ya puesto (lee el ajuste real del altimetro). Si hace falta, queda como cartel PERSISTENTE y parpadeante arriba hasta que pones el altimetro correcto (QNH de salida en tierra al inicio, 1013 al subir por la transicion, QNH al bajar); al detectarlo, desaparece solo. Sin simulador, aviso momentaneo como antes.",
+        "El punto de descenso (TOD) queda siempre como ultima etiqueta de descenso antes del destino: nunca por delante de un escalon intermedio de descenso, y arranca desde el nivel del ultimo escalon (regimen realista).",
+        "El fin de ascenso (TOC) se marca al alcanzar el PRIMER nivel de crucero (primer escalon), no el crucero final: si el plan sube por escalones, los ascensos siguientes ya van marcados aparte.",
+        "Arreglado el perfil de crucero escalonado (subida Y bajada): vuelve a volar el nivel mas bajo que salva el terreno de cada zona (sube con antelacion antes de un obstaculo y baja de nivel al llegar a zona baja, p. ej. descenso escalonado a 6500), en vez de quedarse fijo en el crucero planificado. El crucero que planificas sigue siendo el nivel maximo que se muestra.",
+        "La etiqueta de tu avion muestra la altitud INDICADA (la que marca tu altimetro, segun el QNH/1013), no la verdadera, para que coincida con el simulador. Los calculos de terreno, TOC y TOD siguen usando la altitud verdadera.",
+        "Las marcas de escalon de ascenso/descenso (↑/↓) del mapa se borran conforme se cumple su objetivo de altitud (igual que el TOC y el TOD al alcanzarlos). En el panel de perfil se siguen viendo todas.",
+        "Los avisos de escalon de crucero (subir/bajar a un nivel) ya no saltan si tu avion esta ya a ese nivel."
+      ]
+    },
     {
       "version": "2.1.0",
       "date": "2026-12-27",
