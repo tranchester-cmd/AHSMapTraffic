@@ -1,8 +1,21 @@
 {
-  "latest": "2.2.0",
-  "date": "2026-12-28",
+  "latest": "2.3.0",
+  "date": "2027-01-01",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "2.3.0",
+      "date": "2027-01-01",
+      "notes": [
+        "[pequeno] Corregido el aviso persistente de subir/bajar a un nivel bajo la caja: ahora compara con la altitud INDICADA (altimetro), no la verdadera, para que no diga 'baja' mientras subias con QNH alto ni se quede sin borrar al nivelar.",
+        "[pequeno] El aviso del QNH de salida en tierra ya NO salta hasta que el avion esta arrancado (motor en marcha) y con la avionica encendida.",
+        "[pequeno] La caja de arriba muestra como crucero el nivel MAXIMO del plan (crucero + escalones de subida), no el primer crucero (p. ej. FL085 en vez de FL065).",
+        "[pequeno] El aviso de cambio de altimetro (tierra, 1013 y QNH) ahora es una ALARMA: cartel rojo parpadeante y sonido de alarma repetido hasta que pones el altimetro correcto (respeta el interruptor de sonido).",
+        "[pequeno] La alerta de proximidad ahora tiene en cuenta la altura: solo salta en rojo si el trafico esta a menos de 5 NM Y a menos de 1.000 ft de diferencia vertical (antes avisaba aunque pasara muy por encima o por debajo). Muestra la distancia y la diferencia de altitud (+400 ft / -2.500 ft).",
+        "[pequeno] Las frecuencias de las dependencias ATC de AirHispania ya son las reales: se leen de la tabla 'Dependencias de Control activas' de la web de AHS (la que tiene puesta el controlador) y solo si no estan se usa la publicada del aerodromo, que podia no coincidir (p. ej. 118.20 en vez de 120.20).",
+        "[pequeno] La caja de arriba al llegar al destino ya no dice 'circuito a izquierdas/derechas': ahora pone 'Viento en cola izquierda/derecha pista XX' y despues el primer giro y los rumbos del viento en cola, de la base y del final, todos en negrita. Sin cruzar la pista salen solo los dos circuitos del lado en que estas; si cruzas la pista salen los otros dos."
+      ]
+    },
     {
       "version": "2.2.0",
       "date": "2026-12-28",
