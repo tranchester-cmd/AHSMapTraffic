@@ -1,8 +1,21 @@
 {
-  "latest": "2.3.0",
-  "date": "2027-01-01",
+  "latest": "2.3.1",
+  "date": "2027-01-02",
   "url": "https://github.com/tranchester-cmd/AHSMapTraffic/releases/latest/download/AHSMapTraffic_Instalador.exe",
   "releases": [
+    {
+      "version": "2.3.1",
+      "date": "2027-01-02",
+      "notes": [
+        "La camara automatica vuelve a hacer zoom en el aerodromo de origen al empezar un vuelo nuevo aunque uses la misma ruta que el vuelo anterior (o reinicies el vuelo en el simulador): antes se quedaba en la fase del vuelo anterior y no hacia el zoom.",
+        "El perfil de altura con ascensos escalonados ya no hace 'dientes': un valle entre dos tramos altos solo se baja y se vuelve a subir si mide al menos 30 NM (y da tiempo a bajar y subir al ritmo del avion, mas un tramo nivelado minimo de 3 NM). Si es mas corto, se mantiene el nivel alto.",
+        "En el perfil escalonado, dos cambios de nivel seguidos en el mismo sentido y muy juntos (p. ej. dos descensos en poco mas de 1 NM) ahora se unen en un solo cambio (FL075 a FL055 en vez de FL075 a FL065 y luego a FL055).",
+        "El terreno que cuenta para el perfil de altura, los niveles, el punto mas alto de la ruta y su marca en el mapa es solo el que esta en tu camino: pasillo de 0,5 NM a cada lado de la ruta (antes 4,3 NM para el punto mas alto y solo la linea de la ruta para el perfil). Una montaña mas lateral de 0,5 NM ya no cambia el nivel.",
+        "En VFR el margen sobre el terreno en zona de montana (terreno por encima de 3.000 ft) baja de 2.000 ft a 1.500 ft, asi el perfil sube menos por un pico aislado (p. ej. con 5.927 ft basta FL075 en vez de FL095). En IFR sigue en 2.000 ft.",
+        "El desplegable 'Tipo' de avion ahora incluye muchos mas aviones: monomotores y bimotores de piston, turbohelices, reactores ejecutivos y reactores regionales y de linea (Airbus, Boeing, Embraer, Bombardier...), con valores tipicos aproximados de ascenso y crucero.",
+        "Perfil de altura cerca del destino: si hay un pico alto antes del aerodromo, el perfil lo pasa con el margen de seguridad (en vez de bajar antes por debajo del terreno) y baja despues mas inclinado; avisa con 'Descenso exigente' y recomienda la tasa de bajada en ft/min. Si ni con una bajada 2,5 veces mas pendiente que la de la casilla de descenso se puede, no se dibuja el escalon de subida imposible (antes salia un diente: subia un poco y enseguida bajaba)."
+      ]
+    },
     {
       "version": "2.3.0",
       "date": "2027-01-01",
